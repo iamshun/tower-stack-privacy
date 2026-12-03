@@ -33,7 +33,7 @@
       <p>遊戲無須註冊或登入。遊戲在裝置上產生隨機的安裝識別碼，並儲存語言、音效偏好、本機最佳成績、待送成績、稱號選擇及排行榜快取。裝置上的資料可透過清除 App 資料或解除安裝來移除。系統可能依照你的設定備份或移轉資料，相關副本由你的系統備份設定管理。</p>
       <p>第 1.1 版起，遊戲會在裝置上記錄已完成的局數，以及是否已向商店發出評分邀請，用來決定何時邀請你評分。你提交的評分與評論由 App Store 或 Google Play 處理。</p>
       <h3>線上預估與排行榜</h3>
-      <p>連線結算時，遊戲會將樓層與安裝識別碼送往排行榜服務，取得排名與段位預估。查看或刷新排行榜也會使用安裝識別碼，以傳回公開榜單與你的名次。預估請求不會建立公開成績。</p>
+      <p>支援樓層統計的版本會下載每個樓層的彙總玩家人數，暫存在裝置上，用來估算段位。下載時不傳送該局樓層或安裝識別碼。較舊版本在連線結算時會將樓層與安裝識別碼送往排行榜服務，以取得排名與段位預估。查看或刷新排行榜時會使用安裝識別碼，以傳回公開榜單與你的名次。段位預估不會建立公開成績。</p>
       <p>選擇登錄後，遊戲會送出安裝識別碼、單局識別碼、樓層、該局的落點資料及適用的稱號代碼，讓服務驗證成績。服務會保存通過驗證的成績、提交時間與識別資料，落點資料用於當次驗證。送出失敗時，已選擇登錄的成績可能在裝置上排隊，在排行榜服務再次同步時重試。</p>
       <p>首次登錄成功會建立榜單資料並獲得公開玩家代碼。稱號從遊戲提供的清單選擇。更換稱號時會傳送稱號代碼與安裝識別碼。公開榜單可提供上榜者的稱號、公開玩家代碼、樓層、名次、段位、百分位與成績時間。私人安裝識別碼、單局識別碼與落點資料不會出現在公開榜單。舊版本的稱號回報如有送出，服務可能仍保留回報者識別碼、稱號代碼與時間。</p>
       <h3>服務提供者與資料保護</h3>
@@ -51,7 +51,7 @@
       <p>The game works without registration or sign-in. It creates a random installation identifier and stores your language and sound preferences, local best score, pending scores, title choice, and cached rankings on your device. To remove local data, clear the app's data or uninstall it. Your device may back up or transfer app data according to your system settings, where you can also manage those copies.</p>
       <p>Starting with version 1.1, the game stores the number of completed rounds and whether it has requested a rating prompt on your device. It uses this information to decide when to invite you to rate the game. The App Store or Google Play handles any ratings or reviews you submit.</p>
       <h3>Online estimates and leaderboard</h3>
-      <p>When you finish a run online, the game sends your floor count and installation identifier to the leaderboard service to estimate your rank and tier. Viewing or refreshing the board also uses the installation identifier to return public scores and your own rank. A preview does not create a public score.</p>
+      <p>Versions that use floor statistics download aggregate player counts for each floor and cache them on your device to estimate your tier. The download does not send your run's floor count or installation identifier. Older versions send your floor count and installation identifier to the leaderboard service when you finish a run online to estimate rank and tier. Viewing or refreshing the board uses the installation identifier to return public scores and your own rank. A tier estimate does not create a public score.</p>
       <p>If you choose to submit a score, the game sends the installation identifier, a run identifier, your floor count, placement data from the run, and a title code when applicable. The service uses placement data to verify that request and keeps the accepted score, submission time, and related identifiers. A failed submission may stay queued on your device and retry the next time the leaderboard service syncs.</p>
       <p>Your first accepted score creates a leaderboard profile with a public player code. You pick a title from the game's list. When you change it, the game sends the title code and installation identifier. The public leaderboard can show listed players' titles, public player codes, floor counts, ranks, tiers, percentiles, and score dates. It does not publish private installation identifiers, run identifiers, or placement data. The service may still keep the reporter identifier, title code, and time for a title report submitted from an older version.</p>
       <h3>Service providers and data protection</h3>
@@ -69,7 +69,7 @@
       <p>登録やログインは不要です。ゲームはランダムなインストール識別子を生成し、言語や効果音の設定、自己ベスト、送信待ちのスコア、選んだ称号、ランキングのキャッシュとともに端末に保存します。アプリデータの消去やアンインストールで端末上のデータを削除できます。システムの設定によってはデータがバックアップまたは移行され、そのコピーはシステムのバックアップ設定で管理できます。</p>
       <p>バージョン 1.1 以降は、評価の案内を出すタイミングを判断するため、完了したプレイ回数と、ストアに評価の案内をリクエストしたかどうかを端末に保存します。投稿した評価やレビューは App Store または Google Play が取り扱います。</p>
       <h3>順位の目安とオンラインランキング</h3>
-      <p>オンラインでプレイを終えると、順位と段位の目安を得るため、階数とインストール識別子をランキングサービスに送信します。ランキングを表示したり更新したりするときも、公開スコアと自分の順位を取得するために識別子を使用します。目安を算出するだけではスコアは公開されません。</p>
+      <p>階ごとの統計を使うバージョンは、各階のプレイヤー数を集計したデータを取得して端末に一時保存し、段位の目安を算出します。この取得時に、プレイで到達した階数やインストール識別子は送信しません。旧バージョンでは、オンラインでプレイを終えると順位と段位の目安を得るため、階数とインストール識別子をランキングサービスに送信します。ランキングの表示や更新では、公開スコアと自分の順位を取得するために識別子を使用します。段位の目安を算出するだけではスコアは公開されません。</p>
       <p>スコアの登録を選ぶと、インストール識別子、プレイ識別子、階数、そのプレイでのフロアの配置データ、該当する場合は称号コードを送信します。配置データはそのリクエストでの検証に使い、サービスは検証済みのスコア、登録時刻、関連する識別子を保存します。送信に失敗した場合は端末で保留し、次回ランキングサービスと同期する際に再試行することがあります。</p>
       <p>初回の登録が受理されると、ランキング用のプロフィールが作成され、公開プレイヤーコードが発行されます。称号は用意された一覧から選び、変更時には称号コードとインストール識別子を送信します。公開ランキングには、掲載者の称号、公開プレイヤーコード、階数、順位、段位、パーセンタイル、記録日時が表示される場合があります。非公開のインストール識別子、プレイ識別子、配置データは公開しません。旧バージョンから称号の通報が送られていた場合は、通報者の識別子、称号コード、送信日時がサービスに残っていることがあります。</p>
       <h3>サービス提供者とデータ保護</h3>
@@ -87,7 +87,7 @@
       <p>가입하거나 로그인하지 않아도 게임을 이용할 수 있습니다. 게임은 무작위 설치 식별자를 생성하고, 언어 및 효과음 설정, 기기의 최고 기록, 전송 대기 중인 기록, 선택한 칭호와 순위표 캐시를 기기에 저장합니다. 앱 데이터를 지우거나 앱을 삭제하면 기기에 저장된 데이터를 지울 수 있습니다. 시스템 설정에 따라 앱 데이터가 백업되거나 다른 기기로 이전될 수 있으며, 해당 사본은 시스템 백업 설정에서 관리할 수 있습니다.</p>
       <p>버전 1.1부터는 평가를 요청할 시점을 판단하기 위해 완료한 플레이 횟수와 스토어에 평가 안내를 요청했는지 여부를 기기에 저장합니다. 제출한 평점과 리뷰는 App Store 또는 Google Play에서 처리합니다.</p>
       <h3>온라인 예상 순위 및 순위표</h3>
-      <p>인터넷에 연결된 상태에서 한 판이 끝나면 예상 순위와 등급을 확인하기 위해 층수와 설치 식별자를 순위표 서비스에 보냅니다. 순위표를 보거나 새로 고칠 때에도 공개 기록과 내 순위를 불러오기 위해 설치 식별자를 사용합니다. 예상 순위를 확인하는 것만으로 기록이 공개되지는 않습니다.</p>
+      <p>층별 통계를 지원하는 버전은 각 층의 플레이어 수를 집계한 데이터를 내려받아 기기에 임시 저장하고 티어를 예상하는 데 사용합니다. 통계를 내려받을 때는 해당 플레이의 층수나 설치 식별자를 보내지 않습니다. 이전 버전은 인터넷에 연결된 상태에서 한 판이 끝나면 예상 순위와 티어를 확인하기 위해 층수와 설치 식별자를 순위표 서비스에 보냅니다. 순위표를 확인하거나 새로 고칠 때는 공개 기록과 내 순위를 불러오기 위해 설치 식별자를 사용합니다. 티어를 예상하는 것만으로 기록이 공개되지는 않습니다.</p>
       <p>기록 등록을 선택하면 설치 식별자, 플레이 식별자, 층수, 해당 플레이의 층 배치 데이터 및 해당되는 경우 칭호 코드를 보냅니다. 서비스는 층 배치 데이터를 해당 요청의 검증에 사용하며, 검증된 기록과 등록 시간, 관련 식별자를 저장합니다. 등록에 실패하면 요청이 기기에 대기 상태로 남아 순위표 서비스와 다시 동기화할 때 재시도될 수 있습니다.</p>
       <p>첫 기록이 승인되면 공개 플레이어 코드가 있는 순위표 프로필이 만들어집니다. 칭호는 게임이 제공하는 목록에서 선택합니다. 칭호를 바꿀 때 칭호 코드와 설치 식별자를 보냅니다. 공개 순위표에는 순위에 오른 플레이어의 칭호, 공개 플레이어 코드, 층수, 순위, 등급, 백분위 및 기록 시간이 표시될 수 있습니다. 비공개 설치 식별자, 플레이 식별자, 층 배치 데이터는 공개하지 않습니다. 이전 버전에서 칭호 신고를 보낸 경우 신고자 식별자와 칭호 코드, 신고 시간이 서비스에 남아 있을 수 있습니다.</p>
       <h3>서비스 제공업체와 데이터 보호</h3>
